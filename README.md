@@ -3,6 +3,8 @@
 An interactive data story about 44 flagship phones from Apple, Samsung, Google and OnePlus, 2015 to 2025.
 CS171 (Visualization) final project, Harvard, fall 2026. By Zaid Ahmed.
 
+**Website:** https://zaidahmed7.github.io/smartphone-value/
+
 **Main message:** when every flagship costs about the same, the best phone for your money is the one that leads in what you actually use, not the cheapest or the newest.
 
 ## Run it on your computer
@@ -145,4 +147,3 @@ The story is the one in Prototype V3.3. This round put the site on the web.
 
 - `npm run build` writes the finished site to `docs/`, and GitHub Pages publishes that folder. The workflow that rebuilt the site on GitHub after every push is gone, so the files that are published are the files that were tested.
 - The About screen links to this repository ("Code and data on GitHub"). On GitHub Pages the link is worked out from the page's own address, so it stays right if the repository is renamed.
-- `.nojekyll`, here and in `docs/`, tells GitHub Pages to publish the files as they are.
